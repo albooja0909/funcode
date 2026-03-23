@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>행운 로또 번호 뽑기</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="top">
+        <h1 class="title">행운 로또 번호 뽑기</h1>
+        <p class="subtitle">1부터 45 사이에서 6개 번호를 뽑아요.</p>
+      </header>
+
+      <div class="centerBtnWrap">
+        <button id="drawBtn" class="drawBtn" type="button">[번호 뽑기!]</button>
+      </div>
+
+      <section class="section" aria-live="polite">
+        <h2 class="sectionTitle">이번 번호</h2>
+        <div id="currentBalls" class="balls" aria-label="이번에 뽑은 6개 번호"></div>
+        <p id="currentHint" class="hint">버튼을 누르면 귀여운 공들이 뿅! 하고 등장해요.</p>
+      </section>
+
+      <section class="section">
+        <h2 class="sectionTitle">최근 5회</h2>
+        <div id="history" class="history" aria-label="최근 5회 기록"></div>
+      </section>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+
